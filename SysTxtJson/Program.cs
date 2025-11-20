@@ -6,9 +6,11 @@ namespace SysTxtJson
     {
         static void Main(string[] args)
         {
+            // Using System.Text.Json for reading data from a json document without defining extra classes.
+
 
             // ---------------------------------------------------------
-            // using JsonDocument
+            // Using JsonDocument
 
             string jsonString =
                 """
@@ -34,14 +36,14 @@ namespace SysTxtJson
             }
 
             // ---------------------------------------------------------
-            // using JsonSerializer + Dictionary (this only works if all the keys and values are strings)
+            // Using JsonSerializer + Dictionary (this only works if all the keys and values are strings)
 
             string jsonStringKV =
                """
                 {
                   "Name": "John Doe", 
                   "Age": "30",
-                  "Address": "Main road 1"
+                  "Address": "Main road 1"                   
                 }                
                 """;
 
